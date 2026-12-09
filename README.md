@@ -20,5 +20,5 @@ python manage.py runserver 8001
 ```
 
 Usuario por defecto para Basic Auth:
-- Usuario: `api_user`
-- Contraseña: `api_password123`
+- Usuario: `root`
+- Contraseña: `rootroot`

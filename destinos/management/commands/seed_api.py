@@ -10,11 +10,11 @@ class Command(BaseCommand):
     help = 'Crea el usuario para Autenticación Básica y destinos iniciales de ejemplo.'
 
     def handle(self, *args, **options):
-        if not User.objects.filter(username='api_user').exists():
-            User.objects.create_user(username='api_user', password='api_password123')
-            self.stdout.write(self.style.SUCCESS('Usuario api_user creado (clave: api_password123).'))
+        if not User.objects.filter(username='root').exists():
+            User.objects.create_user(username='root', password='rootroot')
+            self.stdout.write(self.style.SUCCESS('Usuario root creado (clave: rootroot).'))
         else:
-            self.stdout.write('Usuario api_user ya existe.')
+            self.stdout.write('Usuario root ya existe.')
 
         if not User.objects.filter(username='admin').exists():
             User.objects.create_superuser(username='admin', email='admin@example.com', password='admin123')
